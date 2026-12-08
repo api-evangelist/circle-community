@@ -189,15 +189,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://circle.so)
 - [Documentation](https://api.circle.so)
-- [Getting started](https://api.circle.so/apis/admin-api/quick-start)
-- [API reference](https://api.circle.so/llms-full.txt)
+- [Getting started](https://help.circle.so/p/audience/onboarding)
 - [Pricing](https://circle.so/pricing)
-- [Support](https://help.circle.so)
+- [Support](https://help.circle.so/)
 - [Blog](https://circle.so/blog)
 - [Trust centre](https://trust.circle.so/)
 - [Terms of service](https://circle.so/terms)
 - [Privacy policy](https://circle.so/privacy)
-- [Status](https://status.circle.so)
+- [Status](https://status.circle.so/)
 
 ## API Evangelist rating
 
