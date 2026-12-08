@@ -112,7 +112,19 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Circle Community Agentic Access](https://apis.io/agentic-access/circle-community/circle-community-agentic-access/)
+- [Circle Agentic Access](https://apis.io/agentic-access/circle-community/circle-community-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [HeadlessAuthToken](https://apis.io/schemas/circle-community/circle-community-headless-auth-token/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Circle Community Context](https://apis.io/jsonld/circle-community/circle-community-context/)
 
 #### Collections (8)
 
@@ -127,36 +139,49 @@ Postman and Open Collection request collections.
 - [Circle Developer Platform Admin - Courses Headless - Auth API](https://apis.io/collections/circle-community/open-circle-community-headless-auth-api/)
 - [Circle Developer Platform Admin - Courses Headless - Member API](https://apis.io/collections/circle-community/open-circle-community-headless-member-api/)
 
-#### Governance rules (1)
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Circle Admin Courses Api Phrasing Overlay](https://apis.io/overlays/circle-community/circle-community-admin-courses-api-phrasing-overlay/)
+- [Circle Admin Events Api Phrasing Overlay](https://apis.io/overlays/circle-community/circle-community-admin-events-api-phrasing-overlay/)
+- [Circle Admin Members Api Phrasing Overlay](https://apis.io/overlays/circle-community/circle-community-admin-members-api-phrasing-overlay/)
+- [Circle Admin Posts Api Phrasing Overlay](https://apis.io/overlays/circle-community/circle-community-admin-posts-api-phrasing-overlay/)
+- [Circle Admin Spaces Api Phrasing Overlay](https://apis.io/overlays/circle-community/circle-community-admin-spaces-api-phrasing-overlay/)
+- [Circle Headless Auth Api Phrasing Overlay](https://apis.io/overlays/circle-community/circle-community-headless-auth-api-phrasing-overlay/)
+- [Circle Headless Member Api Phrasing Overlay](https://apis.io/overlays/circle-community/circle-community-headless-member-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Circle — asyncapi rules](https://apis.io/rules/circle-community/circle-community-asyncapi-spectral-rules/)
+- [Circle API Rules](https://apis.io/rules/circle-community/circle-community-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Circle Community Authentication](https://apis.io/security/circle-community/circle-community-authentication/)
-- [Circle Community Domain Security](https://apis.io/security/circle-community/circle-community-domain-security/)
+- [Circle Authentication](https://apis.io/security/circle-community/circle-community-authentication/)
+- [Circle Domain Security](https://apis.io/security/circle-community/circle-community-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Circle Community Plans Pricing](https://apis.io/plans/circle-community/circle-community-plans-pricing/)
+- [Circle Plans Pricing](https://apis.io/plans/circle-community/circle-community-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Circle Community Rate Limits](https://apis.io/rate-limits/circle-community/circle-community-rate-limits/)
+- [Circle Rate Limits](https://apis.io/rate-limits/circle-community/circle-community-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Circle Community Finops](https://apis.io/finops/circle-community/circle-community-finops/)
+- [Circle Finops](https://apis.io/finops/circle-community/circle-community-finops/)
 
 ## Where to find this API
 
@@ -164,22 +189,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://circle.so)
 - [Documentation](https://api.circle.so)
+- [Getting started](https://api.circle.so/apis/admin-api/quick-start)
+- [API reference](https://api.circle.so/llms-full.txt)
+- [Pricing](https://circle.so/pricing)
+- [Support](https://help.circle.so)
 - [Blog](https://circle.so/blog)
+- [Trust centre](https://trust.circle.so/)
+- [Terms of service](https://circle.so/terms)
+- [Privacy policy](https://circle.so/privacy)
+- [Status](https://status.circle.so)
 
 ## API Evangelist rating
 
-**Kin Score 30.1** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 29.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
+| Discoverability | 75.0 |
 | Contract quality | 56.3 |
 | Contract governance | 11.4 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 32.7** — agent-ready
+**Agent readiness 33.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -192,10 +225,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -204,8 +237,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/circle-community/](https://apis.io/providers/circle-community/).
 
